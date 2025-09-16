@@ -1,4 +1,4 @@
-Welcome to the alien-biomes wiki!
+Welcome to the Alien Biomes wiki!
 # Implemented Features
 # Planned Features
 ## Biomes
