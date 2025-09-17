@@ -14,7 +14,9 @@ Welcome to the Alien Biomes wiki!
 * New Blocks:
   * Smooth Stony Chondrite (Nice texture, like outside of asteroid)
   * Rough Stony Chondrite (Gravelly texture, like inside of asteroid
-  * Carbonaceous Chondrite
+  * Carbonaceous Chondrite. Occasionally drops Olivine gems, which can be processed into Peridot and then used for tools
+  * Block of Olivine. Crafted from Olivine gems
+  * Gem Polisher (name wip). Machine that polishes Olivine gems into Peridot. Crafted from Iron, Redstone, and Olivine
 ### Crater Desert
 * Colorful Sand (multiple variants?)
 * Craters
